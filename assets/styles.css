@@ -9,6 +9,7 @@
     background-color: var(--blue-cyan);
 }
 body{
+    transition: all .5s linear;
     margin: 0;
     display: grid;
     grid-template-rows: auto 1fr auto;
