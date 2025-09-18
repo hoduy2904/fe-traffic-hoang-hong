@@ -1,0 +1,370 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Work\\CSharp\\plc-webform-template\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7FFC86E8-5650-4843-8C61-BD3CC93E64B8}|plc-webform-template\\plc-webform-template.csproj|d:\\work\\csharp\\plc-webform-template\\plc-webform-template\\datarealtime.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FFC86E8-5650-4843-8C61-BD3CC93E64B8}|plc-webform-template\\plc-webform-template.csproj|solutionrelative:plc-webform-template\\datarealtime.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FFC86E8-5650-4843-8C61-BD3CC93E64B8}|plc-webform-template\\plc-webform-template.csproj|d:\\work\\csharp\\plc-webform-template\\plc-webform-template\\datarealtime.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{7FFC86E8-5650-4843-8C61-BD3CC93E64B8}|plc-webform-template\\plc-webform-template.csproj|solutionrelative:plc-webform-template\\datarealtime.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FFC86E8-5650-4843-8C61-BD3CC93E64B8}|plc-webform-template\\plc-webform-template.csproj|d:\\work\\csharp\\plc-webform-template\\plc-webform-template\\traffic.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{7FFC86E8-5650-4843-8C61-BD3CC93E64B8}|plc-webform-template\\plc-webform-template.csproj|solutionrelative:plc-webform-template\\traffic.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FFC86E8-5650-4843-8C61-BD3CC93E64B8}|plc-webform-template\\plc-webform-template.csproj|d:\\work\\csharp\\plc-webform-template\\plc-webform-template\\components\\bannergroup.ascx||{F390D63C-F7D8-4E74-AA04-57C1ECF53D4D}",
+      "RelativeMoniker": "D:0:0:{7FFC86E8-5650-4843-8C61-BD3CC93E64B8}|plc-webform-template\\plc-webform-template.csproj|solutionrelative:plc-webform-template\\components\\bannergroup.ascx||{F390D63C-F7D8-4E74-AA04-57C1ECF53D4D}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FFC86E8-5650-4843-8C61-BD3CC93E64B8}|plc-webform-template\\plc-webform-template.csproj|d:\\work\\csharp\\plc-webform-template\\plc-webform-template\\components\\bannergroup.ascx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FFC86E8-5650-4843-8C61-BD3CC93E64B8}|plc-webform-template\\plc-webform-template.csproj|solutionrelative:plc-webform-template\\components\\bannergroup.ascx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FFC86E8-5650-4843-8C61-BD3CC93E64B8}|plc-webform-template\\plc-webform-template.csproj|D:\\Work\\CSharp\\plc-webform-template\\plc-webform-template\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{7FFC86E8-5650-4843-8C61-BD3CC93E64B8}|plc-webform-template\\plc-webform-template.csproj|solutionrelative:plc-webform-template\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FFC86E8-5650-4843-8C61-BD3CC93E64B8}|plc-webform-template\\plc-webform-template.csproj|D:\\Work\\CSharp\\plc-webform-template\\plc-webform-template\\feature.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{7FFC86E8-5650-4843-8C61-BD3CC93E64B8}|plc-webform-template\\plc-webform-template.csproj|solutionrelative:plc-webform-template\\feature.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FFC86E8-5650-4843-8C61-BD3CC93E64B8}|plc-webform-template\\plc-webform-template.csproj|D:\\Work\\CSharp\\plc-webform-template\\plc-webform-template\\components\\layout\\_tablelogs.ascx||{F390D63C-F7D8-4E74-AA04-57C1ECF53D4D}",
+      "RelativeMoniker": "D:0:0:{7FFC86E8-5650-4843-8C61-BD3CC93E64B8}|plc-webform-template\\plc-webform-template.csproj|solutionrelative:plc-webform-template\\components\\layout\\_tablelogs.ascx||{F390D63C-F7D8-4E74-AA04-57C1ECF53D4D}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FFC86E8-5650-4843-8C61-BD3CC93E64B8}|plc-webform-template\\plc-webform-template.csproj|D:\\Work\\CSharp\\plc-webform-template\\plc-webform-template\\components\\layout\\_sidebar.ascx||{F390D63C-F7D8-4E74-AA04-57C1ECF53D4D}",
+      "RelativeMoniker": "D:0:0:{7FFC86E8-5650-4843-8C61-BD3CC93E64B8}|plc-webform-template\\plc-webform-template.csproj|solutionrelative:plc-webform-template\\components\\layout\\_sidebar.ascx||{F390D63C-F7D8-4E74-AA04-57C1ECF53D4D}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FFC86E8-5650-4843-8C61-BD3CC93E64B8}|plc-webform-template\\plc-webform-template.csproj|D:\\Work\\CSharp\\plc-webform-template\\plc-webform-template\\components\\layout\\_header.ascx||{F390D63C-F7D8-4E74-AA04-57C1ECF53D4D}",
+      "RelativeMoniker": "D:0:0:{7FFC86E8-5650-4843-8C61-BD3CC93E64B8}|plc-webform-template\\plc-webform-template.csproj|solutionrelative:plc-webform-template\\components\\layout\\_header.ascx||{F390D63C-F7D8-4E74-AA04-57C1ECF53D4D}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FFC86E8-5650-4843-8C61-BD3CC93E64B8}|plc-webform-template\\plc-webform-template.csproj|d:\\work\\csharp\\plc-webform-template\\plc-webform-template\\components\\colorcounttimetable.ascx||{F390D63C-F7D8-4E74-AA04-57C1ECF53D4D}",
+      "RelativeMoniker": "D:0:0:{7FFC86E8-5650-4843-8C61-BD3CC93E64B8}|plc-webform-template\\plc-webform-template.csproj|solutionrelative:plc-webform-template\\components\\colorcounttimetable.ascx||{F390D63C-F7D8-4E74-AA04-57C1ECF53D4D}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FFC86E8-5650-4843-8C61-BD3CC93E64B8}|plc-webform-template\\plc-webform-template.csproj|d:\\work\\csharp\\plc-webform-template\\plc-webform-template\\scheduler.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{7FFC86E8-5650-4843-8C61-BD3CC93E64B8}|plc-webform-template\\plc-webform-template.csproj|solutionrelative:plc-webform-template\\scheduler.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FFC86E8-5650-4843-8C61-BD3CC93E64B8}|plc-webform-template\\plc-webform-template.csproj|d:\\work\\csharp\\plc-webform-template\\plc-webform-template\\ac.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{7FFC86E8-5650-4843-8C61-BD3CC93E64B8}|plc-webform-template\\plc-webform-template.csproj|solutionrelative:plc-webform-template\\ac.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FFC86E8-5650-4843-8C61-BD3CC93E64B8}|plc-webform-template\\plc-webform-template.csproj|d:\\work\\csharp\\plc-webform-template\\plc-webform-template\\components\\colorcounttimetable.ascx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FFC86E8-5650-4843-8C61-BD3CC93E64B8}|plc-webform-template\\plc-webform-template.csproj|solutionrelative:plc-webform-template\\components\\colorcounttimetable.ascx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FFC86E8-5650-4843-8C61-BD3CC93E64B8}|plc-webform-template\\plc-webform-template.csproj|d:\\work\\csharp\\plc-webform-template\\plc-webform-template\\components\\colorcounttimetable.ascx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FFC86E8-5650-4843-8C61-BD3CC93E64B8}|plc-webform-template\\plc-webform-template.csproj|solutionrelative:plc-webform-template\\components\\colorcounttimetable.ascx.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FFC86E8-5650-4843-8C61-BD3CC93E64B8}|plc-webform-template\\plc-webform-template.csproj|D:\\Work\\CSharp\\plc-webform-template\\plc-webform-template\\site.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{7FFC86E8-5650-4843-8C61-BD3CC93E64B8}|plc-webform-template\\plc-webform-template.csproj|solutionrelative:plc-webform-template\\site.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FFC86E8-5650-4843-8C61-BD3CC93E64B8}|plc-webform-template\\plc-webform-template.csproj|d:\\work\\csharp\\plc-webform-template\\plc-webform-template\\assets\\css\\styles.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{7FFC86E8-5650-4843-8C61-BD3CC93E64B8}|plc-webform-template\\plc-webform-template.csproj|solutionrelative:plc-webform-template\\assets\\css\\styles.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FFC86E8-5650-4843-8C61-BD3CC93E64B8}|plc-webform-template\\plc-webform-template.csproj|d:\\work\\csharp\\plc-webform-template\\plc-webform-template\\traffic.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FFC86E8-5650-4843-8C61-BD3CC93E64B8}|plc-webform-template\\plc-webform-template.csproj|solutionrelative:plc-webform-template\\traffic.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FFC86E8-5650-4843-8C61-BD3CC93E64B8}|plc-webform-template\\plc-webform-template.csproj|D:\\Work\\CSharp\\plc-webform-template\\plc-webform-template\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FFC86E8-5650-4843-8C61-BD3CC93E64B8}|plc-webform-template\\plc-webform-template.csproj|solutionrelative:plc-webform-template\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FFC86E8-5650-4843-8C61-BD3CC93E64B8}|plc-webform-template\\plc-webform-template.csproj|D:\\Work\\CSharp\\plc-webform-template\\plc-webform-template\\app_start\\bundleconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FFC86E8-5650-4843-8C61-BD3CC93E64B8}|plc-webform-template\\plc-webform-template.csproj|solutionrelative:plc-webform-template\\app_start\\bundleconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1184662542:0:{bf84ea66-d821-4dba-b1b1-2777d8574775}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1164594721:0:{bf84ea66-d821-4dba-b1b1-2777d8574775}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DataRealTime.aspx.cs",
+              "DocumentMoniker": "D:\\Work\\CSharp\\plc-webform-template\\plc-webform-template\\DataRealTime.aspx.cs",
+              "RelativeDocumentMoniker": "plc-webform-template\\DataRealTime.aspx.cs",
+              "ToolTip": "D:\\Work\\CSharp\\plc-webform-template\\plc-webform-template\\DataRealTime.aspx.cs",
+              "RelativeToolTip": "plc-webform-template\\DataRealTime.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T17:32:02.553Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DataRealTime.aspx",
+              "DocumentMoniker": "D:\\Work\\CSharp\\plc-webform-template\\plc-webform-template\\DataRealTime.aspx",
+              "RelativeDocumentMoniker": "plc-webform-template\\DataRealTime.aspx",
+              "ToolTip": "D:\\Work\\CSharp\\plc-webform-template\\plc-webform-template\\DataRealTime.aspx",
+              "RelativeToolTip": "plc-webform-template\\DataRealTime.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-09-18T17:29:18.094Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BannerGroup.ascx",
+              "DocumentMoniker": "D:\\Work\\CSharp\\plc-webform-template\\plc-webform-template\\Components\\BannerGroup.ascx",
+              "RelativeDocumentMoniker": "plc-webform-template\\Components\\BannerGroup.ascx",
+              "ToolTip": "D:\\Work\\CSharp\\plc-webform-template\\plc-webform-template\\Components\\BannerGroup.ascx",
+              "RelativeToolTip": "plc-webform-template\\Components\\BannerGroup.ascx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003302|",
+              "WhenOpened": "2025-09-18T17:24:28.252Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BannerGroup.ascx.cs",
+              "DocumentMoniker": "D:\\Work\\CSharp\\plc-webform-template\\plc-webform-template\\Components\\BannerGroup.ascx.cs",
+              "RelativeDocumentMoniker": "plc-webform-template\\Components\\BannerGroup.ascx.cs",
+              "ToolTip": "D:\\Work\\CSharp\\plc-webform-template\\plc-webform-template\\Components\\BannerGroup.ascx.cs",
+              "RelativeToolTip": "plc-webform-template\\Components\\BannerGroup.ascx.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwA8AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T17:18:42.845Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Scheduler.aspx",
+              "DocumentMoniker": "D:\\Work\\CSharp\\plc-webform-template\\plc-webform-template\\Scheduler.aspx",
+              "RelativeDocumentMoniker": "plc-webform-template\\Scheduler.aspx",
+              "ToolTip": "D:\\Work\\CSharp\\plc-webform-template\\plc-webform-template\\Scheduler.aspx",
+              "RelativeToolTip": "plc-webform-template\\Scheduler.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-09-18T17:00:03.498Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AC.aspx",
+              "DocumentMoniker": "D:\\Work\\CSharp\\plc-webform-template\\plc-webform-template\\AC.aspx",
+              "RelativeDocumentMoniker": "plc-webform-template\\AC.aspx",
+              "ToolTip": "D:\\Work\\CSharp\\plc-webform-template\\plc-webform-template\\AC.aspx",
+              "RelativeToolTip": "plc-webform-template\\AC.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-09-13T16:57:29.667Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Feature.aspx",
+              "DocumentMoniker": "D:\\Work\\CSharp\\plc-webform-template\\plc-webform-template\\Feature.aspx",
+              "RelativeDocumentMoniker": "plc-webform-template\\Feature.aspx",
+              "ToolTip": "D:\\Work\\CSharp\\plc-webform-template\\plc-webform-template\\Feature.aspx",
+              "RelativeToolTip": "plc-webform-template\\Feature.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-09-13T16:26:21.653Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Traffic.aspx",
+              "DocumentMoniker": "D:\\Work\\CSharp\\plc-webform-template\\plc-webform-template\\Traffic.aspx",
+              "RelativeDocumentMoniker": "plc-webform-template\\Traffic.aspx",
+              "ToolTip": "D:\\Work\\CSharp\\plc-webform-template\\plc-webform-template\\Traffic.aspx",
+              "RelativeToolTip": "plc-webform-template\\Traffic.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-09-18T16:17:47.837Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Default.aspx",
+              "DocumentMoniker": "D:\\Work\\CSharp\\plc-webform-template\\plc-webform-template\\Default.aspx",
+              "RelativeDocumentMoniker": "plc-webform-template\\Default.aspx",
+              "ToolTip": "D:\\Work\\CSharp\\plc-webform-template\\plc-webform-template\\Default.aspx",
+              "RelativeToolTip": "plc-webform-template\\Default.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-09-13T16:15:05.243Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ColorCountTimeTable.ascx",
+              "DocumentMoniker": "D:\\Work\\CSharp\\plc-webform-template\\plc-webform-template\\Components\\ColorCountTimeTable.ascx",
+              "RelativeDocumentMoniker": "plc-webform-template\\Components\\ColorCountTimeTable.ascx",
+              "ToolTip": "D:\\Work\\CSharp\\plc-webform-template\\plc-webform-template\\Components\\ColorCountTimeTable.ascx",
+              "RelativeToolTip": "plc-webform-template\\Components\\ColorCountTimeTable.ascx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003302|",
+              "WhenOpened": "2025-09-18T15:47:32.366Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_Header.ascx",
+              "DocumentMoniker": "D:\\Work\\CSharp\\plc-webform-template\\plc-webform-template\\Components\\Layout\\_Header.ascx",
+              "RelativeDocumentMoniker": "plc-webform-template\\Components\\Layout\\_Header.ascx",
+              "ToolTip": "D:\\Work\\CSharp\\plc-webform-template\\plc-webform-template\\Components\\Layout\\_Header.ascx",
+              "RelativeToolTip": "plc-webform-template\\Components\\Layout\\_Header.ascx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003302|",
+              "WhenOpened": "2025-09-13T15:34:04.174Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_SideBar.ascx",
+              "DocumentMoniker": "D:\\Work\\CSharp\\plc-webform-template\\plc-webform-template\\Components\\Layout\\_SideBar.ascx",
+              "RelativeDocumentMoniker": "plc-webform-template\\Components\\Layout\\_SideBar.ascx",
+              "ToolTip": "D:\\Work\\CSharp\\plc-webform-template\\plc-webform-template\\Components\\Layout\\_SideBar.ascx",
+              "RelativeToolTip": "plc-webform-template\\Components\\Layout\\_SideBar.ascx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003302|",
+              "WhenOpened": "2025-09-13T15:36:22.159Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_TableLogs.ascx",
+              "DocumentMoniker": "D:\\Work\\CSharp\\plc-webform-template\\plc-webform-template\\Components\\Layout\\_TableLogs.ascx",
+              "RelativeDocumentMoniker": "plc-webform-template\\Components\\Layout\\_TableLogs.ascx",
+              "ToolTip": "D:\\Work\\CSharp\\plc-webform-template\\plc-webform-template\\Components\\Layout\\_TableLogs.ascx",
+              "RelativeToolTip": "plc-webform-template\\Components\\Layout\\_TableLogs.ascx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003302|",
+              "WhenOpened": "2025-09-13T16:10:36.878Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ColorCountTimeTable.ascx.designer.cs",
+              "DocumentMoniker": "D:\\Work\\CSharp\\plc-webform-template\\plc-webform-template\\Components\\ColorCountTimeTable.ascx.designer.cs",
+              "RelativeDocumentMoniker": "plc-webform-template\\Components\\ColorCountTimeTable.ascx.designer.cs",
+              "ToolTip": "D:\\Work\\CSharp\\plc-webform-template\\plc-webform-template\\Components\\ColorCountTimeTable.ascx.designer.cs",
+              "RelativeToolTip": "plc-webform-template\\Components\\ColorCountTimeTable.ascx.designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T16:53:18.143Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Traffic.aspx.cs",
+              "DocumentMoniker": "D:\\Work\\CSharp\\plc-webform-template\\plc-webform-template\\Traffic.aspx.cs",
+              "RelativeDocumentMoniker": "plc-webform-template\\Traffic.aspx.cs",
+              "ToolTip": "D:\\Work\\CSharp\\plc-webform-template\\plc-webform-template\\Traffic.aspx.cs",
+              "RelativeToolTip": "plc-webform-template\\Traffic.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T15:26:37.829Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ColorCountTimeTable.ascx.cs",
+              "DocumentMoniker": "D:\\Work\\CSharp\\plc-webform-template\\plc-webform-template\\Components\\ColorCountTimeTable.ascx.cs",
+              "RelativeDocumentMoniker": "plc-webform-template\\Components\\ColorCountTimeTable.ascx.cs",
+              "ToolTip": "D:\\Work\\CSharp\\plc-webform-template\\plc-webform-template\\Components\\ColorCountTimeTable.ascx.cs",
+              "RelativeToolTip": "plc-webform-template\\Components\\ColorCountTimeTable.ascx.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA9wBgAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T15:31:30.734Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "styles.css",
+              "DocumentMoniker": "D:\\Work\\CSharp\\plc-webform-template\\plc-webform-template\\assets\\css\\styles.css",
+              "RelativeDocumentMoniker": "plc-webform-template\\assets\\css\\styles.css",
+              "ToolTip": "D:\\Work\\CSharp\\plc-webform-template\\plc-webform-template\\assets\\css\\styles.css",
+              "RelativeToolTip": "plc-webform-template\\assets\\css\\styles.css",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-09-18T16:24:42.925Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Site.Master",
+              "DocumentMoniker": "D:\\Work\\CSharp\\plc-webform-template\\plc-webform-template\\Site.Master",
+              "RelativeDocumentMoniker": "plc-webform-template\\Site.Master",
+              "ToolTip": "D:\\Work\\CSharp\\plc-webform-template\\plc-webform-template\\Site.Master",
+              "RelativeToolTip": "plc-webform-template\\Site.Master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-09-13T15:17:44.044Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "RouteConfig.cs",
+              "DocumentMoniker": "D:\\Work\\CSharp\\plc-webform-template\\plc-webform-template\\App_Start\\RouteConfig.cs",
+              "RelativeDocumentMoniker": "plc-webform-template\\App_Start\\RouteConfig.cs",
+              "ToolTip": "D:\\Work\\CSharp\\plc-webform-template\\plc-webform-template\\App_Start\\RouteConfig.cs",
+              "RelativeToolTip": "plc-webform-template\\App_Start\\RouteConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T16:24:33.641Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "BundleConfig.cs",
+              "DocumentMoniker": "D:\\Work\\CSharp\\plc-webform-template\\plc-webform-template\\App_Start\\BundleConfig.cs",
+              "RelativeDocumentMoniker": "plc-webform-template\\App_Start\\BundleConfig.cs",
+              "ToolTip": "D:\\Work\\CSharp\\plc-webform-template\\plc-webform-template\\App_Start\\BundleConfig.cs",
+              "RelativeToolTip": "plc-webform-template\\App_Start\\BundleConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-13T16:25:06.577Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

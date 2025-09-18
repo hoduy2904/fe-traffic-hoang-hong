@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35818.85 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "plc-webform-template", "plc-webform-template\plc-webform-template.csproj", "{7FFC86E8-5650-4843-8C61-BD3CC93E64B8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7FFC86E8-5650-4843-8C61-BD3CC93E64B8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7FFC86E8-5650-4843-8C61-BD3CC93E64B8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7FFC86E8-5650-4843-8C61-BD3CC93E64B8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7FFC86E8-5650-4843-8C61-BD3CC93E64B8}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {90F3E495-0FE2-48F9-852A-0E71B673D63F}
+	EndGlobalSection
+EndGlobal
